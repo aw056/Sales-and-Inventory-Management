@@ -1,9 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Download, Plus } from "lucide-react";
 import { Button } from "#/components/ui/button";
-import { Card, CardContent, CardHeader } from "#/components/ui/card";
-import ProductFilter from "#/features/products/components/ProductFilter";
-import ProductTable from "#/features/products/components/ProductTable";
+import { Card, CardContent } from "#/components/ui/card";
+import { DataTable } from "#/components/ui/data-table";
+import { columns } from "#/features/products/components/columns";
 
 export const Route = createFileRoute("/(app)/products")({
 	component: RouteComponent,
@@ -30,12 +30,8 @@ function RouteComponent() {
 			</div>
 
 			<Card>
-				<CardHeader>
-					<ProductFilter />
-				</CardHeader>
-
 				<CardContent>
-					<ProductTable />
+					<DataTable columns={columns} data={[]} />
 				</CardContent>
 			</Card>
 		</div>
