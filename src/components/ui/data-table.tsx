@@ -2,7 +2,6 @@ import { type ColumnDef, type RowData, useTable } from "@tanstack/react-table";
 import { Info } from "lucide-react";
 import {
 	Empty,
-	EmptyDescription,
 	EmptyHeader,
 	EmptyMedia,
 	EmptyTitle,
@@ -15,7 +14,10 @@ import {
 	TableHeader,
 	TableRow,
 } from "#/components/ui/table";
-import { type DataTableFeatures, features } from "./data-table-features";
+import {
+	type DataTableFeatures,
+	features,
+} from "../../lib/data-table-features";
 
 interface DataTableProps<TData extends RowData> {
 	columns: ColumnDef<DataTableFeatures, TData>[];

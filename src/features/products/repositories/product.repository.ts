@@ -1,13 +1,13 @@
-import { and, count, desc, eq, ilike, not } from "drizzle-orm";
+import { and, count, desc, eq, ilike } from "drizzle-orm";
 import { db } from "#/db";
 import { products } from "#/db/schema";
-import type { ProductFilters } from "../types/product.types";
+import type { filterProductInput } from "../types/product.types";
 
 export const productRepository = {
-	async findAll(filters: ProductFilters) {
+	async findAll({ businessId, filters }: filterProductInput) {
 		const conditions = [
-			eq(products.business_id, filters.businessId),
-			not(eq(products.is_active, true)),
+			eq(products.business_id, businessId),
+			eq(products.is_active, true),
 		];
 
 		if (filters.search) {

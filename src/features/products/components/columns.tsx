@@ -1,5 +1,5 @@
 import { createColumnHelper } from "@tanstack/react-table";
-import type { DataTableFeatures } from "#/components/ui/data-table-features";
+import type { DataTableFeatures } from "#/lib/data-table-features";
 import type { Product } from "../types/product.types";
 
 const columnHelper = createColumnHelper<DataTableFeatures, Product>();
