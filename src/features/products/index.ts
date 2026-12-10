@@ -1,5 +1,5 @@
 // components
-export { default as ProductsTable } from "./components/products-table";
+export { default as ProductTable } from "./components/product-table";
 
 // Hooks
 export { useProducts } from "./hooks/use-products";

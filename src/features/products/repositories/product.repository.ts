@@ -5,10 +5,7 @@ import type { filterProductInput } from "../types/product.types";
 
 export const productRepository = {
 	async findAll({ businessId, filters }: filterProductInput) {
-		const conditions = [
-			eq(products.business_id, businessId),
-			eq(products.is_active, true),
-		];
+		const conditions = [eq(products.business_id, businessId)];
 
 		if (filters.search) {
 			conditions.push(ilike(products.name, `%${filters.search}%`));

@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Download, Plus } from "lucide-react";
 import { Button } from "#/components/ui/button";
 import { Card, CardContent } from "#/components/ui/card";
-import { ProductsTable } from "#/features/products";
+import { ProductTable } from "#/features/products";
 
 export const Route = createFileRoute("/(app)/products")({
 	component: RouteComponent,
@@ -30,7 +30,7 @@ function RouteComponent() {
 
 			<Card>
 				<CardContent>
-					<ProductsTable />
+					<ProductTable />
 				</CardContent>
 			</Card>
 		</div>
